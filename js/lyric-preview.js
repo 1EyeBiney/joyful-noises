@@ -19,10 +19,6 @@ async function load(i){if(i<0||i>=buttons.length)return;const token=++requestId;
 }
 if(moreThan){
   stageTitle.textContent=b.dataset.title;
-  const transcribed=i===5 || i===6;
-  document.querySelector('.caption-note').textContent=transcribed
-    ? 'Draft transcription from the recording. Words and timing need review.'
-    : 'Lyric timing is approximate.';
   stageLabel.textContent='Track '+(i+1)+' of '+buttons.length;
   reader.href=b.closest('.song-row').querySelector('.song-links a').href;
   cues=window.moreThanWeCanSeeCaptions?.[i+1] || [];

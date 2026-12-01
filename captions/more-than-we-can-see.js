@@ -628,7 +628,7 @@ window.moreThanWeCanSeeCaptions = {
     {
       "start": 39.0,
       "end": 42.0,
-      "text": "[Words unclear]"
+      "text": "Up and down that row again."
     },
     {
       "start": 44.5,
@@ -668,12 +668,12 @@ window.moreThanWeCanSeeCaptions = {
     {
       "start": 84.0,
       "end": 95.84,
-      "text": "That same old worry filled your head My hand was halfway to the door"
+      "text": "That same old worry filled your head\nMy hand was halfway to the door"
     },
     {
       "start": 95.84,
       "end": 107.84,
-      "text": "But I hung my coat up like before I drew a chair up next to you"
+      "text": "But I hung my coat up like before\nI drew a chair up next to you"
     },
     {
       "start": 107.84,
@@ -688,7 +688,7 @@ window.moreThanWeCanSeeCaptions = {
     {
       "start": 116.0,
       "end": 122.0,
-      "text": "[Words unclear]"
+      "text": "I listened, nurtured like the morning dew."
     },
     {
       "start": 125.0,
@@ -698,7 +698,7 @@ window.moreThanWeCanSeeCaptions = {
     {
       "start": 130.0,
       "end": 136.0,
-      "text": "The sun will rise on the fields of green"
+      "text": "The sun will rise on fields of green"
     },
     {
       "start": 136.0,
@@ -728,7 +728,7 @@ window.moreThanWeCanSeeCaptions = {
     {
       "start": 164.0,
       "end": 168.0,
-      "text": "[Words unclear]"
+      "text": "Remind me of spreading your light."
     },
     {
       "start": 168.0,
@@ -753,12 +753,12 @@ window.moreThanWeCanSeeCaptions = {
     {
       "start": 192.0,
       "end": 196.0,
-      "text": "Today this little row is mine"
+      "text": "Today this little row is mine\nI'll tend it Lord, till growth is seen"
     },
     {
       "start": 196.0,
       "end": 208.0,
-      "text": "In due season, Lord, in Your good time\nWatch the seedlings grow and climb"
+      "text": "In due season, Lord, in Your good time\nWatch the seedlings sprout, grow and climb"
     },
     {
       "start": 208.0,
@@ -780,7 +780,7 @@ window.moreThanWeCanSeeCaptions = {
     {
       "start": 21.0,
       "end": 28.0,
-      "text": "Their God could save them from the flames"
+      "text": "Their God could save them from the flames\nIn Him they could confide."
     },
     {
       "start": 28.0,
@@ -790,7 +790,7 @@ window.moreThanWeCanSeeCaptions = {
     {
       "start": 31.0,
       "end": 34.0,
-      "text": "[Words unclear]"
+      "text": "When called to bow."
     },
     {
       "start": 34.0,
@@ -845,7 +845,7 @@ window.moreThanWeCanSeeCaptions = {
     {
       "start": 76.0,
       "end": 79.0,
-      "text": "[Words unclear]"
+      "text": "The field has yielded dust,"
     },
     {
       "start": 79.0,
@@ -855,7 +855,7 @@ window.moreThanWeCanSeeCaptions = {
     {
       "start": 82.0,
       "end": 84.0,
-      "text": "The One my heart [words unclear]"
+      "text": "The One my heart can trust."
     },
     {
       "start": 84.0,
@@ -865,17 +865,17 @@ window.moreThanWeCanSeeCaptions = {
     {
       "start": 91.0,
       "end": 98.0,
-      "text": "Today I walk the empty rows and lift my praises there"
+      "text": "Today I walk the empty rows\nand lift my praises there"
     },
     {
       "start": 98.0,
       "end": 104.0,
-      "text": "Even if the answer changes nothing here"
+      "text": "Even if\nthe answer changes nothing here"
     },
     {
       "start": 104.0,
       "end": 111.0,
-      "text": "Even if I have to sing it through my tears"
+      "text": "Even if\nI have to sing it through my tears"
     },
     {
       "start": 112.0,
@@ -945,7 +945,7 @@ window.moreThanWeCanSeeCaptions = {
     {
       "start": 196.0,
       "end": 201.0,
-      "text": "I need the help I used to give"
+      "text": "Even if I need the help I used to give"
     },
     {
       "start": 201.0,
@@ -955,7 +955,7 @@ window.moreThanWeCanSeeCaptions = {
     {
       "start": 206.0,
       "end": 215.0,
-      "text": "Even if you are worthy still"
+      "text": "Even if  ...\nyou are worthy still"
     }
   ],
   "8": [
