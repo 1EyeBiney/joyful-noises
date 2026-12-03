@@ -33,7 +33,6 @@ if(embeddedLyrics){
 stageTitle.textContent=original?b.dataset.title:i===0?'Before the Morning':b.dataset.title;stageVersion.textContent=original?'Original Electronic Edition':i===0?'Gentle Slide Remix':'Acoustic and Worship Edition';stageLabel.textContent='Track '+String(i+1).padStart(2,'0')+' of 13';reader.href=(original?'original-songs/':'preview-songs/')+String(i+1).padStart(2,'0')+'.html';error.hidden=true;showText('Loading lyrics…');updateToggle();play();try{const response=await fetch(b.dataset.captions,{cache:'no-store'});if(!response.ok)throw Error('Captions unavailable');const data=await response.json();if(token!==requestId)return;cues=data.cues;loading=false;updateLyrics()}catch{if(token===requestId){loading=false;showText('The timed lyrics could not be loaded.\nYou can still listen to the album.')}}}
 buttons.forEach((button,index)=>button.addEventListener('click',()=>{
   load(index);
-  if(embeddedLyrics) stageTitle.focus();
 }));
 root.querySelector('[data-action=previous]').addEventListener('click',()=>load(Math.max(0,current-1)));
 root.querySelector('[data-action=rewind]').addEventListener('click',()=>{audio.currentTime=Math.max(0,audio.currentTime-15);updateTime()});
