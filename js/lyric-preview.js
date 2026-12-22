@@ -4,7 +4,7 @@ const root=document.querySelector('#album-player');if(!root)return;
 const audio=root.querySelector('audio'),status=document.querySelector('#now-playing'),toggle=root.querySelector('[data-action=playpause]');
 const buttons=[...document.querySelectorAll('.play-track')],windowText=document.querySelector('#lyric-window'),stageTitle=document.querySelector('#stage-title'),stageVersion=document.querySelector('#stage-version'),stageLabel=document.querySelector('#stage-label'),reader=document.querySelector('#stage-reader'),seek=document.querySelector('#seek'),clock=document.querySelector('#time-readout'),error=document.querySelector('#play-error');
 const edition=document.body.dataset.edition;
-const embeddedLyrics=edition==='more-than-we-can-see'||edition==='raising-cane';
+const embeddedLyrics=edition==='more-than-we-can-see'||edition==='raising-cane'||edition==='more-than-we-can-see-acoustic';
 let current=-1,cues=[],lastText='',requestId=0,loading=false;
 const time=s=>{s=Number.isFinite(s)?Math.max(0,s):0;return Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0')};
 function showText(text){if(text===lastText)return;lastText=text;windowText.replaceChildren();const p=document.createElement('p');text.split('\n').forEach((line,i)=>{if(i)p.append(document.createElement('br'));p.append(document.createTextNode(line))});windowText.append(p)}
@@ -22,7 +22,7 @@ if(embeddedLyrics){
   stageTitle.textContent=b.dataset.title;
   stageLabel.textContent='Track '+(i+1)+' of '+buttons.length;
   reader.href=b.closest('.song-row').querySelector('.song-links a').href;
-  cues=(edition==='raising-cane'?window.raisingCaneCaptions:window.moreThanWeCanSeeCaptions)?.[i+1] || [];
+  cues=(edition==='raising-cane'?window.raisingCaneCaptions:edition==='more-than-we-can-see-acoustic'?window.moreThanWeCanSeeAcousticCaptions:window.moreThanWeCanSeeCaptions)?.[i+1] || [];
   loading=false;
   error.hidden=true;
   updateLyrics();
